@@ -4,4 +4,4 @@
 
 ### Page Links
 
-![Database](https://github.com/cubOlson/Deathclock/wiki/Database)
+[Database](https://github.com/cubOlson/Deathclock/wiki/Database)

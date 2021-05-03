@@ -5,4 +5,4 @@
 ### Page Links
 
 [Database](https://github.com/cubOlson/Deathclock/wiki/Database)
-[Features]
+[Features](https://github.com/cubOlson/Deathclock/wiki/MVP-Features)

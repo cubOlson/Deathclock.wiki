@@ -7,7 +7,7 @@
 ### /signup
 - signup
 
-## /logout 
+### /logout 
 - logout
 
 ### /newClock

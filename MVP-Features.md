@@ -1,4 +1,4 @@
-# MVP's:
+
 ### Required
 - User CRUD
 - DeathClock creation/deletion

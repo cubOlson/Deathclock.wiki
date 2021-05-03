@@ -10,3 +10,6 @@
 
 ### Features
 [Features](https://github.com/cubOlson/Deathclock/wiki/MVP-Features)
+
+### API
+[Routes](https://github.com/cubOlson/Deathclock/wiki/API-Routes)

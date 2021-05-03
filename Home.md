@@ -13,3 +13,7 @@
 
 ### API
 [Routes](https://github.com/cubOlson/Deathclock/wiki/API-Routes)
+
+### Front-End
+[Routes](https://github.com/cubOlson/Deathclock/wiki/Front-End-Routes)
+

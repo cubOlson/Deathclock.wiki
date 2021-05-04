@@ -1,7 +1,7 @@
 
 ## Required
 - ### User Auth
- - get users authed
+-- get users authed
 - ### Heroku Hosting
 - ### User CRUD
 - ### DeathClock creation/deletion

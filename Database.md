@@ -49,6 +49,7 @@
 ("clockId" references Clocks.id)
 
 ## Tags
+(For easy identification of common risks associated with the activity)
 
 | var | description |
 | ---- | ---- |

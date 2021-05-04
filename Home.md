@@ -17,3 +17,6 @@
 ### Front-End
 [Routes](https://github.com/cubOlson/Deathclock/wiki/Front-End-Routes)
 
+### Wireframes
+[The Frames](https://github.com/cubOlson/Deathclock/wiki/Wireframes)
+

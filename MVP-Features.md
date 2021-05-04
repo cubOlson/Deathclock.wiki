@@ -13,7 +13,7 @@
 6. ### Clocks notify friends on completion
     1. When clocks run down, all users following the clock's user will be notified.
 
-###Stretch Goals
+## Stretch Goals
 - AWS integration for user profile picture upload
 - allow the app to text users if number is given
 - use Google Maps API to autofill portions of DeathClock form for easier location and tracking

@@ -1,6 +1,6 @@
 
-### Required
-- User CRUD
+## Required
+- ### User CRUD
 - DeathClock creation/deletion
 - Users can follow users and view their clocks
 - Clocks notify friends on completion

@@ -10,6 +10,14 @@
 | imageUrl | varchar |
 | bio | varchar |
 
+## User Follows
+
+| var | description |
+| ---- | ---- |
+| id | integer, primary key |
+| thisUser | integer, not null, foreignKey |
+| followsUser | integer, not null, foreignKey |
+
 ## Clocks 
 
 | var | description |
@@ -31,12 +39,29 @@
 | var | description |
 | ---- | ---- |
 | id | integer, primary key |
-| clockId | integer, foreignkey |
+| clockId | integer, foreignKey |
 | food | varchar |
 | water | varchar |
 | temp | varchar |
 | shelter | varchar |
 | tools | varchar |
+
+## Tags
+
+| var | description |
+| ---- | ---- |
+| id | integer, primary key |
+| name | varchar, not null |
+|description | varchar, not null |
+| imageUrl | varchar, not null |
+
+## TagJoin
+| var | description |
+| ---- | ---- |
+| id | integer, primary key |
+| clockId | integer, not null, foreignKey |
+| tagId | integer, not null, foreignKey |
+
 
 
 

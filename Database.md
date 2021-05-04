@@ -26,4 +26,17 @@
 | endLat | float |
 | endLong | float |
 
+## Supplies
+
+| var | description |
+| ---- | ---- |
+| id | integer, primary key |
+| clockId | integer, foreignkey |
+| food | varchar |
+| water | varchar |
+| temp | varchar |
+| shelter | varchar |
+| tools | varchar |
+
+
 

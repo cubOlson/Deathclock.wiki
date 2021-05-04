@@ -25,6 +25,7 @@
 | var | description |
 | ---- | ---- |
 | id | integer, primary key |
+| userId | integer, foreignKey |
 | title | varchar, not null |
 | description | varchar, not null |
 | danger | integer, not null |
@@ -35,6 +36,8 @@
 | startLong | float |
 | endLat | float |
 | endLong | float |
+
+("userId" references User.id)
 
 ## Supplies
 

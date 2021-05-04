@@ -1,9 +1,12 @@
 
 ## Required
+- ### User Auth
+ - get users authed
+- ### Heroku Hosting
 - ### User CRUD
-- DeathClock creation/deletion
-- Users can follow users and view their clocks
-- Clocks notify friends on completion
+- ### DeathClock creation/deletion
+- ### Users can follow users and view their clocks
+- ### Clocks notify friends on completion
 
 ###Stretch Goals
 - AWS integration for user profile picture upload

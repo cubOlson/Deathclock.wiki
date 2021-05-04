@@ -18,6 +18,8 @@
 | thisUser | integer, not null, foreignKey |
 | followsUser | integer, not null, foreignKey |
 
+("thisUser" and "followsUser" reference Users.id)
+
 ## Clocks 
 
 | var | description |
@@ -46,6 +48,8 @@
 | shelter | varchar |
 | tools | varchar |
 
+("clockId" references Clocks.id)
+
 ## Tags
 
 | var | description |
@@ -61,6 +65,9 @@
 | id | integer, primary key |
 | clockId | integer, not null, foreignKey |
 | tagId | integer, not null, foreignKey |
+
+("clockId" references Clocks.id)
+("tagId" references Tags.id)
 
 
 

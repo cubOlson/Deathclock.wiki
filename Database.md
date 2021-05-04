@@ -2,6 +2,5 @@
 
 ## Users
 
-| var  | description |
 | ---- | ---- |
 | id | primary key |

@@ -10,3 +10,20 @@
 | imageUrl | varchar |
 | bio | varchar |
 
+## Clocks 
+
+| var | description |
+| ---- | ---- |
+| id | integer, primary key |
+| title | varchar, not null |
+| description | varchar, not null |
+| danger | integer, not null |
+| startTime | date, not null |
+| endTime | date, not null |
+| address | varchar |
+| startLat | float |
+| startLong | float |
+| endLat | float |
+| endLong | float |
+
+

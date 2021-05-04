@@ -2,5 +2,11 @@
 
 ## Users
 
+| var | description |
 | ---- | ---- |
-| id | primary key |
+| id | integer, primary key |
+| username | varchar, unique, not null |
+| hashedPassword | varchar, not null |
+| imageUrl | varchar |
+| bio | varchar |
+
